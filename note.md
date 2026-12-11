@@ -19,7 +19,7 @@ login-> manamboatra programme autonome(main)=> afaka manao select * patient=> mg
 - autonome= mrecuperer patient rehetra=> pour chacun, generer un qrcode (contient: https://localhost:77:patient/[id])
     (usr/local/cd/patient/[id]/qrcode/[id]-qrcode.jpeg)= mitontona eo amnio ny virtualhost(url associena am repertoire ao anaty disque dur) any apache
 - manao virtualhost iray
-on recupere seulement le jpeg amle fiche
+on recupere seulement le jpeg amle fiche.....
 
 
 ### Sprint 2
