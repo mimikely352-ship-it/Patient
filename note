@@ -1,0 +1,24 @@
+creer une annotation et recuperer,tester si il existe 
+nom any,attribut any, place ny
+aiza le champs misy azy?
+-> am classe,methode,attribut
+
+mcreer classe mapiasa azy,tester
+
+jar -tf lib/essai.jar (pour verifier si ao daoly le .class)
+
+
+
+#### Ito le mandefa anle main
+sudo mkdir -p /usr/local/cd && sudo chown -R "$USER":"$USER" /usr/local/cd
+ls -la /usr/local/cd/patient/*/qrcode/
+
+javac -cp "lib/*" -d build/autonome autonome/PatientApi.java autonome/Main.java
+curl -i -s "http://localhost:8080/extra2/api/patients" | head -n 25
+curl -i -s "http://10.126.60.214/extra2/fichePatient.php?id=5" | head -n 30
+./deploy.sh
+java -cp "build/WEB-INF/classes:lib/*" autonome.Main
+
+
+#### Ito le mijery anle fiche par url
+http://10.126.60.214/extra2/fichePatient.php?id=2
